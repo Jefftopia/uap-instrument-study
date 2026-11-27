@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} · {{ site.title }}</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+<script>window.MathJax = { tex: { displayMath: [['\\[','\\]'], ['$$','$$']] } };</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<nav><a href="{{ '/' | relative_url }}">Overview</a> · <a href="{{ '/blog.html' | relative_url }}">Blog post</a> · <a href="{{ '/paper.html' | relative_url }}">Paper</a></nav>
+<main>
+{{ content }}
+</main>
+<footer>Speculative study; null results are detection limits, not proof of absence. Written with an AI assistant (Claude) under the author's direction.</footer>
+</body>
+</html>

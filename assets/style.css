@@ -1,0 +1,20 @@
+/* Quiet, Tufte-inspired: off-white paper, a serif text face, thin rules, colour only to point. */
+html { font-size: 19px; }
+body { margin: 0; background: #fffff8; color: #111; font-family: "EB Garamond", Georgia, "Times New Roman", serif; line-height: 1.5; }
+nav, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+nav { padding-top: 1.5rem; font-size: 0.9rem; letter-spacing: 0.02em; }
+nav a { color: #111; }
+footer { margin-top: 3rem; padding-bottom: 2rem; border-top: 1px solid #ccc; font-size: 0.8rem; color: #555; }
+h1 { font-weight: 400; font-size: 2rem; line-height: 1.2; margin: 1.5rem 0 1rem; }
+h2 { font-weight: 400; font-style: italic; font-size: 1.45rem; margin: 2.2rem 0 0.6rem; }
+h3 { font-weight: 400; font-style: italic; font-size: 1.15rem; margin: 1.6rem 0 0.4rem; }
+p, li { font-size: 1rem; }
+a { color: #a8321a; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+img { max-width: 100%; height: auto; display: block; margin: 1.5rem 0 0.4rem; }
+em { font-style: italic; }
+table { border-collapse: collapse; width: 100%; font-size: 0.78rem; line-height: 1.35; margin: 1rem 0 1.5rem; display: block; overflow-x: auto; }
+th, td { border-top: 1px solid #ddd; padding: 0.35rem 0.5rem; vertical-align: top; text-align: left; }
+thead th { border-top: 0; border-bottom: 1px solid #111; font-weight: 600; }
+code { font-size: 0.85em; }
+blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 1px solid #ccc; color: #333; }
+mjx-container { overflow-x: auto; overflow-y: hidden; }

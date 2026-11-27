@@ -1,0 +1,8 @@
+title: "UAP instrument study"
+description: "A speculative engineering model of reported orbs and cubes, checked against public instrument records."
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  hard_wrap: false
+exclude: ["README.md"]
