@@ -1,3 +1,3 @@
-# UAP instrument study
+# UAP Instrument Study
 
-Source for the public pages: a blog post and a manuscript draft about a speculative engineering model of reported orbs and cubes, checked against public magnetometer, seismometer, hydrophone, weather-radar and aircraft-transponder records. Built with GitHub Pages (Jekyll).
+Source files for the public static site: an accessible summary essay and a technical manuscript draft evaluating a conditional engineering model of reported spherical and cubic UAP against public magnetometer, seismometer, hydrophone, weather-radar (NEXRAD), and aircraft-transponder (ADS-B) archives. Built with GitHub Pages (Jekyll).
