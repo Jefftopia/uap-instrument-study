@@ -132,6 +132,30 @@ No site showed a significant rise in loitering or orbiting military, government,
 
 **Picatinny Arsenal.** Descriptively (outside planned tests), New Jersey State Police helicopters orbited within 1 km of the arsenal on 18, 19, and 20 November and 14 December, versus zero orbits in the prior 12 days—a short baseline against routine police flights.
 
+### Added later: how long the drones over nuclear plants stayed up
+
+A fair question about the drones over nuclear plants is how long they stayed up. An ordinary drone has to come down when its battery runs low, so one that stays up far too long would stand out. We read every drone report in the two logs the Nuclear Regulatory Commission (NRC) has released, from September 2022 to March 2026. Five reports appear in both logs, which leaves 102 incidents.
+
+Before reading any report, we set the yardstick from makers' own ratings, which are best cases in still air. The best consumer drone of the period, the DJI Mavic 3, is rated at 46 minutes, and the professional DJI Matrice 350 RTK at 55. Flight times have roughly tripled in a decade, so for reports from 2022 on, this yardstick is generous.
+
+No report describes one drone watched without a break for longer than that. The longest single drone seen in one unbroken stretch "hovered for about 25 minutes", at Braidwood in Illinois in December 2024, and the typical one was in view for about 4 minutes. Seventeen incidents ran longer than 45 minutes, some for three hours or more, but every one involved several drones or breaks between sightings. That is what ordinary drones taking turns, or coming back after a battery swap, would look like. In two of them, at Limerick in Pennsylvania and at Arkansas Nuclear One, guards wrote that the same drone came back after a break, over one to two hours. Their notes can't tell us whether it really was the same one.
+
+After seeing these results, we also flagged two kinds of case for a closer look. Twenty of the 102 were watched for more than 35 minutes from first to last sighting, breaks included. Two drones were described as silent: one about 3 by 4 ft at Millstone in Connecticut that "produced no sound", and a small winged one at Diablo Canyon in California that was "extremely quiet". None of the 20 long cases is also a quiet one. Only 3 of the 102 reports mention sound at all, so for most of them we simply don't know how loud the drone was.
+
+On flight time, then, the record shows no clear anomaly, but these are guards' notes and not sensor tracks. The case that most needs a closer look is Salem and Hope Creek in New Jersey, where two drones stayed at the edge of the site for at least three hours and the report never says whether they were swapped. The plant's own security log would settle it. In a fresh-context check, a reviewer that had not seen our sorting sorted 36 of the reports again, and agreed with us on 35.
+
+### Added later: the San Diego weather radar during the Nimitz encounters
+
+In November 2004 the cruiser USS Princeton reportedly tracked objects off Southern California for days, many of them high up; press accounts give 28,000 ft, about 8.5 km. On 14 November an F/A-18 crew saw the "Tic Tac". The positions are not public, but accounts put the area roughly 100 miles south-west of San Diego. The only public instrument that could have looked is the San Diego weather radar, and its 2004 recordings survive. We read all 2,479 of its scans from the week of the encounters, 10 to 16 November, and from the week before, for comparison.
+
+What this radar can test is narrow: something hanging still, high up, for a quarter of an hour. Aircraft can't do that, birds don't fly that high, and clouds and military chaff drift with the wind. Before looking at the encounter days we fixed the rules. We would count a small, sharp echo 4 to 10 km up, over open sea 100 to 250 km south-west of San Diego, that stayed within 2 km of one spot for at least 15 minutes and was not drifting with the wind.
+
+**Could it have seen such a thing?** A radar doesn't see size. It sees how much of its energy bounces back, which engineers call radar size and give as an area. Shape and material matter more than bulk: a person is about 1 m², and a small fighter jet a few m². A weather radar is built for rain, which fills its beam. A single object fills only a sliver of the beam, and the beam widens with distance, from about 1.7 km across at 100 km out to about 3.3 km at 200 km. So the farther away an object is, the fainter it looks. We read the faintest echo the radar reports at each distance from its own data, and compared it with what an object would give. A 10 m² object would have stood out everywhere in the area, even at the edge of the beam, and a 1 m² object out to about 200 km. In the midday scan we checked on 14 November, the higher beams showed nothing at all over the area, which fits the clear skies and calm seas the pilot described. A hovering object would have been the only thing on the screen.
+
+**What it saw.** No echo over the search area met the rules in either week. On 14 November, 134 small, high echoes came and went over the day, and none lasted even three scans. The only echoes anywhere that hung high and still were hills, all in the comparison area: Santa Catalina and San Clemente islands and the Palos Verdes hills, whose strong echoes leak into the higher beams. We added the mask that labels them after the first run, and we say so. One rule from the plan, the 15 minutes, was missing from the first version of the code. Without it, two 10-minute echoes on a showery morning would have counted, and the answer would have been the same.
+
+**What it can't see.** It can't test the famous moves. In his 2023 testimony to Congress, the pilot, David Fravor, said the controller reported the object roughly 60 miles away in less than a minute, and that falls between scans 5 to 10 minutes apart. It can't test anything low: Fravor saw the Tic Tac over the water and then climbing at about 12,000 ft, under the band we searched, for moments before it shot away. And it misses anything that stopped for less than 15 minutes, anything very stealthy, and the radar's blind spots. About 18% of the area is seen only by the lowest beam, which the rules don't count, and the archive has no data for 13.6 hours on 9 and 10 November. The Princeton's own radar records would settle much of this, and they aren't public.
+
 ## What the null results mean
 
 A null measurement sets a detection limit: like a fishing net with a fixed mesh size, an empty net rules out large fish while saying nothing about minnows. Here, the bounds are concrete:
@@ -154,5 +178,7 @@ Three things would narrow these bounds:
 ## Outlook
 
 Taken at face value, reported orb and cube behaviours point to a strong, speed-tied dipole magnet steering air through a coupling absent from known physics. Public magnetometers, seismometers, hydrophones, weather radars, and aircraft transponders saw none of those signals within their reach. Those bounds rule out large, fast craft of the modelled class near instrumented sites while leaving small orbs, low or brief drones, and unmonitored skies open. We plan to update this summary if the pending records requests return substantive data.
+
+Two checks we added later point the same way. No drone in the nuclear-plant logs was watched without a break for longer than a battery lasts, and the San Diego weather radar saw nothing hanging high over the sea during the week of the Nimitz encounters.
 
 *This work was carried out with an AI assistant (Claude) under the author's direction.*
